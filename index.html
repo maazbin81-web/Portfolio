@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Maaz Bin Zubair — Web Developer &amp; Designer, Karachi</title>
+<meta name="description" content="Portfolio of Maaz Bin Zubair, a web developer, front-end developer and graphic designer in Karachi. Four live websites, built and shipped end to end." />
+<meta name="theme-color" content="#f7f3ea" />
+<meta property="og:title" content="Maaz Bin Zubair — Portfolio" />
+<meta property="og:description" content="Web developer, front-end developer and graphic designer in Karachi. Four live sites, designed and built end to end." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="shots/kaya-hero-card.jpg" />
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Instrument+Sans:ital,wght@0,400..600;1,400..500&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a class="brand" href="#top" aria-label="Maaz Bin Zubair, top of page">
+      <span class="brand__mark">MZ</span>
+      <span class="brand__text">Maaz Bin Zubair</span>
+    </a>
+
+    <nav class="nav__links" id="navLinks" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- intro -->
+  <section class="intro" id="top">
+    <canvas class="intro__terrain" id="terrain" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <p class="intro__kicker">Portfolio — 2026</p>
+
+      <div class="hero3d" aria-hidden="true">
+        <span class="hero3d__glow"></span>
+        <span class="hero3d__orbit"><i></i><i></i></span>
+        <span class="hero3d__cube">
+          <i class="f1"></i><i class="f2"></i><i class="f3"></i>
+          <i class="f4"></i><i class="f5"></i><i class="f6"></i>
+        </span>
+      </div>
+
+      <h1 class="intro__name">
+        <span class="intro__name__line">Maaz</span>
+        <span class="intro__name__line">Bin <em>Zubair</em></span>
+      </h1>
+
+      <div class="intro__grid">
+        <p class="intro__lede">
+          Web developer, front-end developer and graphic designer in Karachi. I design pages,
+          build them by hand and put them online — four live sites so far, all below.
+        </p>
+
+        <ul class="intro__links">
+          <li><span>Email</span><a href="mailto:maazbin81@gmail.com">maazbin81@gmail.com</a></li>
+          <li><span>Phone</span><a href="tel:+923702376782">+92 370 2376782</a></li>
+          <li><span>Instagram</span><a href="https://instagram.com/itz_maazxd" target="_blank" rel="noopener">@itz_maazxd ↗</a></li>
+          <li><span>Based in</span><b>Karachi, Pakistan</b></li>
+        </ul>
+      </div>
+
+      <p class="intro__status"><i aria-hidden="true"></i>Open to freelance and full-time work</p>
+
+      <figure class="hero-shot" id="scene">
+        <div class="hero-shot__stage" id="sceneStage">
+          <a class="hero-shot__frame" href="https://kayaa-six.vercel.app" target="_blank" rel="noopener" aria-label="Open the Kaya Restaurant website">
+            <span class="project__bar">
+              <span class="project__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="project__url">kayaa-six.vercel.app</span>
+              <span class="project__live"><i aria-hidden="true"></i>Live</span>
+            </span>
+            <img src="shots/kaya-hero-card.jpg" width="1314" height="876" alt="Home page of the Kaya Restaurant website, built by Maaz Bin Zubair: restaurant interior photo, Kaya Restaurant wordmark and a 4.0 rating from 172 Google reviews." />
+          </a>
+        </div>
+        <figcaption>Kaya Restaurant — designed, built and deployed by me. <a href="#work">See all four sites ↓</a></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- about -->
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="section__label reveal"><span>01</span>About</div>
+
+      <div class="about reveal">
+        <h2 class="h2">I build the page and I make it look right.</h2>
+
+        <div class="about__text">
+          <p>
+            I started with graphic design — logos, menus, posters, social posts — and moved into
+            building the websites those brands needed. That combination is still how I work: the
+            layout, the type and the colours are mine, and so is the code underneath.
+          </p>
+          <p>
+            Most of what I build is for small businesses in Karachi: a restaurant, a product, an
+            app, an agency. The goal is always the same — a site that loads quickly, reads clearly
+            on a phone, and makes the business look like it takes itself seriously.
+          </p>
+          <p>
+            I work in plain HTML, CSS and JavaScript, and I handle the deployment myself, so a
+            project goes from an idea to a live address without passing through three other people.
+          </p>
+        </div>
+      </div>
+
+      <dl class="facts reveal">
+        <div><dt>Name</dt><dd>Maaz Bin Zubair</dd></div>
+        <div><dt>Roles</dt><dd>Web developer · Front-end developer · Graphic designer</dd></div>
+        <div><dt>Location</dt><dd>Karachi, Pakistan — working remotely</dd></div>
+        <div><dt>Builds with</dt><dd>HTML, CSS, JavaScript, Vercel</dd></div>
+        <div><dt>Status</dt><dd><b class="open"><i aria-hidden="true"></i>Available for work</b></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- work -->
+  <section class="section" id="work">
+    <div class="wrap">
+      <div class="section__label reveal"><span>02</span>Work</div>
+
+      <div class="work__head reveal">
+        <h2 class="h2">Four sites, all live.</h2>
+        <p class="work__note">Every one below is online right now. Open any of them.</p>
+      </div>
+
+      
+
+      <article class="project project--feature reveal">
+                <a class="project__shot" href="https://instalanding.ai/demos/craft-studio.html" target="_blank" rel="noopener" aria-label="Open the Refract AI website">
+                  <span class="project__bar">
+                    <span class="project__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                    <span class="project__url">instalanding.ai/demos/craft-studio.html</span>
+                    <span class="project__live"><i aria-hidden="true"></i>Live</span>
+                  </span>
+                  <span class="project__img"><img src="shots/demo-refract.jpg" width="1440" height="1080" loading="lazy" decoding="async" alt="Refract AI site: a giant black headline reading Intelligence for every workflow with a glossy white 3D knot in front of it." /></span>
+                </a>
+                <div class="project__info">
+                  <p class="project__index">01 — SaaS product</p>
+                  <h3 class="project__name"><a href="https://instalanding.ai/demos/craft-studio.html" target="_blank" rel="noopener">Refract AI</a></h3>
+                  <p class="project__tagline">An AI workflow product site — one long-scroll page led by a single poster-scale headline.</p>
+                  <p class="project__desc">
+                    A product page built around one big statement: poster-scale type with a glossy 3D
+                    form set into the headline, followed by a proof-first scroll.
+                  </p>
+                  <dl class="project__specs">
+                    <div><dt>Pages</dt><dd>One — long-scroll product page</dd></div>
+                    <div><dt>Built with</dt><dd>HTML, CSS, JavaScript</dd></div>
+                    <div><dt>Focus</dt><dd>Poster type, glossy 3D hero form</dd></div>
+                  </dl>
+                  <a class="project__link" href="https://instalanding.ai/demos/craft-studio.html" target="_blank" rel="noopener">Visit live site ↗</a>
+                </div>
+              </article>
+
+      <div class="project-grid">
+        <article class="project reveal">
+                <a class="project__shot" href="https://kayaa-six.vercel.app" target="_blank" rel="noopener" aria-label="Open the Kaya Restaurant website">
+                  <span class="project__bar">
+                    <span class="project__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                    <span class="project__url">kayaa-six.vercel.app</span>
+                    <span class="project__live"><i aria-hidden="true"></i>Live</span>
+                  </span>
+                  <span class="project__img">
+                    <img src="shots/kaya-hero-card.jpg" width="1314" height="876" alt="Home page of the Kaya Restaurant website: a darkened photograph of the restaurant interior, the Kaya Restaurant wordmark, a 4.0 rating from 172 Google reviews, and Set the Table and View Menu buttons." />
+                  </span>
+                </a>
+
+                <div class="project__info">
+                  <p class="project__index">02 — Restaurant</p>
+                  <h3 class="project__name"><a href="https://kayaa-six.vercel.app" target="_blank" rel="noopener">Kaya Restaurant</a></h3>
+                  <p class="project__tagline">A six-page restaurant website for a Pakistani, BBQ and Chinese kitchen in Karachi.</p>
+                  <p class="project__desc">
+                    A six-page site for a Pakistani, BBQ and Chinese restaurant in Karachi. The dishes and
+                    the room lead, the Google rating sits in the header of every page, and a table is one
+                    tap away on a phone.
+                  </p>
+                  <ul class="project__points">
+                    <li>Home, menu, about, gallery, events and contact</li>
+                    <li>Menu filtered by Pakistani, BBQ, Chinese and desserts</li>
+                    <li>Opening hours, address and reservations up front</li>
+                  </ul>
+                  <p class="project__meta"><span>Design</span><span>Build</span><span>Deploy</span><span>Vercel</span></p>
+                  <dl class="project__specs">
+                    <div><dt>Pages</dt><dd>Six — home, menu, about, gallery, events, contact</dd></div>
+                    <div><dt>Built with</dt><dd>HTML, CSS, JavaScript</dd></div>
+                    <div><dt>Hosted</dt><dd>Vercel, own domain link</dd></div>
+                  </dl>
+                  <a class="project__link" href="https://kayaa-six.vercel.app" target="_blank" rel="noopener">Visit live site ↗</a>
+                </div>
+              </article>
+
+        <article class="project reveal">
+                  <a class="project__shot" href="https://instalanding.ai/demos/kairo-time-assistant.html" target="_blank" rel="noopener" aria-label="Open the Kairo website">
+                    <span class="project__bar">
+                      <span class="project__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                      <span class="project__url">instalanding.ai/demos/kairo-time-assistant.html</span>
+                      <span class="project__live"><i aria-hidden="true"></i>Live</span>
+                    </span>
+                    <span class="project__img"><img src="shots/demo-kairo.jpg" width="1440" height="900" loading="lazy" decoding="async" alt="Kairo site: a warm black hero with the words Meet Kairo beside a floating phone showing a running time tracker." /></span>
+                  </a>
+                  <div class="project__info">
+                    <p class="project__index">03 — Mobile app</p>
+                    <h3 class="project__name"><a href="https://instalanding.ai/demos/kairo-time-assistant.html" target="_blank" rel="noopener">Kairo</a></h3>
+                    <p class="project__tagline">A one-page launch site for a time-tracking assistant app.</p>
+                    <p class="project__desc">
+                      A page for a time-tracking assistant — warm dark palette, a phone caught mid-session,
+                      and quiet copy that lets the screenshots do the selling.
+                    </p>
+                    <dl class="project__specs">
+                      <div><dt>Pages</dt><dd>One — app launch page</dd></div>
+                      <div><dt>Built with</dt><dd>HTML, CSS, JavaScript</dd></div>
+                      <div><dt>Focus</dt><dd>Product screenshots, warm dark palette</dd></div>
+                    </dl>
+                    <a class="project__link" href="https://instalanding.ai/demos/kairo-time-assistant.html" target="_blank" rel="noopener">Visit live site ↗</a>
+                  </div>
+                </article>
+
+        <article class="project reveal">
+                  <a class="project__shot" href="https://instalanding.ai/demos/kyma-ai-automation-agency.html" target="_blank" rel="noopener" aria-label="Open the KYMA website">
+                    <span class="project__bar">
+                      <span class="project__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                      <span class="project__url">instalanding.ai/demos/kyma-ai-automation-agency.html</span>
+                      <span class="project__live"><i aria-hidden="true"></i>Live</span>
+                    </span>
+                    <span class="project__img"><img src="shots/demo-kyma.jpg" width="1440" height="900" loading="lazy" decoding="async" alt="KYMA site: black background, acid-lime bracketed headline reading Scale your operations 10x without hiring 100 people." /></span>
+                  </a>
+                  <div class="project__info">
+                    <p class="project__index">04 — Agency</p>
+                    <h3 class="project__name"><a href="https://instalanding.ai/demos/kyma-ai-automation-agency.html" target="_blank" rel="noopener">KYMA</a></h3>
+                    <p class="project__tagline">A one-page landing site for an AI automation agency.</p>
+                    <p class="project__desc">
+                      An automation agency in black and acid lime — bracketed headlines, live counters and
+                      navigation built around the menu. Loud on purpose, structured underneath.
+                    </p>
+                    <dl class="project__specs">
+                      <div><dt>Pages</dt><dd>One — agency landing page</dd></div>
+                      <div><dt>Built with</dt><dd>HTML, CSS, JavaScript</dd></div>
+                      <div><dt>Focus</dt><dd>Bracketed headlines, live counters</dd></div>
+                    </dl>
+                    <a class="project__link" href="https://instalanding.ai/demos/kyma-ai-automation-agency.html" target="_blank" rel="noopener">Visit live site ↗</a>
+                  </div>
+                </article>
+
+        <article class="project project--note reveal">
+                  <div class="project__info">
+                    <p class="project__index">05 — Next</p>
+                    <h3 class="project__name">Your project</h3>
+                    <p class="project__desc">
+                      I take on a few builds at a time so each one gets proper attention. If you have a
+                      business that needs a real website, send me a line and I'll tell you what it takes.
+                    </p>
+                    <div class="project__tiles">
+                      <div><b>Landing pages</b><span>One page, one message</span></div>
+                      <div><b>Restaurant sites</b><span>Menu, gallery, bookings</span></div>
+                      <div><b>Product pages</b><span>Apps and SaaS launches</span></div>
+                      <div><b>Brand design</b><span>Logos, menus, posters</span></div>
+                    </div>
+                    <a class="project__link" href="mailto:maazbin81@gmail.com?subject=Project%20enquiry">Email me ↗</a>
+                  </div>
+                </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- skills -->
+  <section class="section" id="skills">
+    <div class="wrap">
+      <div class="section__label reveal"><span>03</span>Skills</div>
+
+      <div class="work__head reveal">
+        <h2 class="h2">What I work with.</h2>
+      </div>
+
+      <div class="skills">
+        <div class="skills__col reveal">
+          <h3>Development</h3>
+          <ul>
+            <li>Semantic HTML5</li>
+            <li>CSS — Grid, Flexbox, animation</li>
+            <li>JavaScript &amp; DOM interactions</li>
+            <li>Responsive, mobile-first builds</li>
+            <li>Cross-browser checks &amp; page speed</li>
+          </ul>
+        </div>
+        <div class="skills__col reveal">
+          <h3>Design</h3>
+          <ul>
+            <li>Layout &amp; art direction</li>
+            <li>Brand &amp; visual identity</li>
+            <li>Typography &amp; colour systems</li>
+            <li>UI design for the web</li>
+            <li>Menus, posters &amp; social graphics</li>
+          </ul>
+        </div>
+        <div class="skills__col reveal">
+          <h3>Delivery</h3>
+          <ul>
+            <li>Vercel deployments</li>
+            <li>Domain &amp; DNS setup</li>
+            <li>Contact forms &amp; contact links</li>
+            <li>Image preparation &amp; optimisation</li>
+            <li>Handover and a walkthrough</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- contact -->
+  <section class="section contact" id="contact">
+    <div class="wrap">
+      <div class="section__label reveal"><span>04</span>Contact</div>
+
+      <div class="contact__body reveal">
+        <h2 class="contact__title">Get in <em>touch.</em></h2>
+        <p class="contact__lede">Email is the quickest way. I answer every message.</p>
+
+        <a class="contact__mail" href="mailto:maazbin81@gmail.com"><span class="contact__mail-text">maazbin81@gmail.com</span><span class="contact__mail-arrow" aria-hidden="true">↗</span></a>
+
+        <dl class="contact__list">
+          <div><dt>Phone</dt><dd><a href="tel:+923702376782">+92 370 2376782</a></dd></div>
+          <div><dt>Instagram</dt><dd><a href="https://instagram.com/itz_maazxd" target="_blank" rel="noopener">@itz_maazxd ↗</a></dd></div>
+          <div><dt>Location</dt><dd>Karachi, Pakistan</dd></div>
+          <div><dt>Availability</dt><dd><b class="open"><i aria-hidden="true"></i>Open to work</b></dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <p>© <span id="year">2026</span> Maaz Bin Zubair</p>
+    <nav aria-label="Footer">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="#top">Back to top ↑</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
